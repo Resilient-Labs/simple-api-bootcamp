@@ -1,22 +1,9 @@
-# 📊 Project: Simple API 1
+# 🐈 🐾 Project: Simple API 1
 
 ### Goal: Display data returned from an api
 
-### How to submit your code for review:
-
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
-
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+### <img width="980" alt="simpleapi" src="https://user-images.githubusercontent.com/78456343/135722117-7a4dbea4-ec0e-4356-a775-d318020b2015.png">
+### How it was made:
+This used html, css, JS and an API
+### What I learned:
+I learned that APIS retrieve data such as pictures, videos, text.
