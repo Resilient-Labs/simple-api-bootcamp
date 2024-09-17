@@ -1,3 +1,19 @@
+# Lorem Ipsum Bacon Baby!
+
+This is a simple API where the user can click on the "Choose Your Bacon" button and bacon lorem ipsum text will appear.
+
+<img width="724" alt="Screen Shot 2022-05-22 at 2 02 12 PM" src="https://user-images.githubusercontent.com/102008028/169709455-05b81649-0475-4a9f-82d7-e6b23d02124e.png">
+
+## Languages Used 
+
+This was created using HTML5, CSS3, and JavaScript. 
+
+## Lessons Learned 
+
+The hardest part of this project was finding a working API.
+
+## Assignment Guidelines Below: 
+
 # 📊 Project: Simple API 1
 
 ### Goal: Display data returned from an api
