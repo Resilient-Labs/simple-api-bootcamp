@@ -1,0 +1,53 @@
+body{
+    background-image: url(background.jpg);
+    background-size: 100%;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+h1{
+    text-align: center;
+    font-size: 40px;
+    background-color: white;
+    color: orange;
+}
+
+p{
+    text-align: center;
+    font-size: 25px;
+    color: white;
+}
+
+.container1{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    padding-top: 28%;
+
+}
+
+.container2{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+
+}
+
+.button{
+    background-color: white;
+    color: orange;
+    font-size: 20px;
+    text-align: center;
+    border-color: white;
+}
+
+.quoteInsert{
+    color: orange;
+    background-color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
