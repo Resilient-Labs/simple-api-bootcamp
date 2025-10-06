@@ -3,8 +3,8 @@
 A bold, playful trivia game where you pick a **category**, hit **Start**, and decide whether each statement is **True or False**.  
 Built for both **solo thinkers** and **friendly competition**, it brings game-night energy without the timer stress.
 
-**Link to project:** (replace with your live demo link)  
-![screenshot](./screenshot.png "Truth Be Told — A True/False Trivia Game")
+[Link to project](https://simple-trivia-api.vercel.app/)  
+![screenshot](img/trivia.png "Truth Be Told — A True/False Trivia Game")
 
 ---
 
