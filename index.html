@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="game-wrap">
+    <h2>Truth Be Told</h2>
+
+    <!-- Categories -->
+    <section id="categories">
+        <button data-cat="" class="selected">Any</button>
+        <button data-cat="9">General Knowledge</button>
+        <button data-cat="17">Science & Nature</button>
+        <button data-cat="22">Geography</button>
+        <button data-cat="32">Cartoons & Animations</button>
+        <button data-cat="15">Video Games</button>
+        <button data-cat="20">Mythology</button>
+        <button data-cat="12">Music</button>
+    </section>
+
+    <button id="startGame" class="cta">Start Game</button>
+
+    <h3 id="question"></h3>
+
+    <section id="choices" class="tf">
+        <label class="tf-btn">
+            <input type="radio" name="choice" value="True"> True
+        </label>
+        <label class="tf-btn">
+            <input type="radio" name="choice" value="False"> False
+        </label>
+    </section>
+
+    <p id="feedback"></p>
+    <button id="submitAnswer" disabled class="secondary">Submit</button>
+    <button id="next" class="secondary">Next</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+
+</html>
