@@ -1,22 +1,33 @@
-# 📊 Project: Simple API 1
+# 🎯 Truth Be Told — A True/False Trivia Game
 
-### Goal: Display data returned from an api
+A bold, playful trivia game where you pick a **category**, hit **Start**, and decide whether each statement is **True or False**.  
+Built for both **solo thinkers** and **friendly competition**, it brings game-night energy without the timer stress.
 
-### How to submit your code for review:
+**Link to project:** (replace with your live demo link)  
+![screenshot](./screenshot.png "Truth Be Told — A True/False Trivia Game")
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+---
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## How It’s Made:
+**Tech used:** HTML, CSS, JavaScript  
+
+Truth Be Told fetches True/False questions from the **Open Trivia DB API** and displays them in a clean, vibrant interface.  
+The layout features **8 colorful square category tiles** arranged in two rows of four, bold typography using **Bungee** and **Rubik**, and a simple flow — choose, play, and see if you’re right.
+
+---
+
+## Optimizations
+- Add a score counter or streak tracker.  
+- Include a sound effect or visual “correct/incorrect” animation.  
+- Add category icons for faster visual selection.  
+- Introduce a “Play Again” or “Random Mix” button.  
+- Optional timer mode for competitive play.
+
+---
+
+## Lessons Learned
+- Working with boolean data and rendering questions dynamically.  
+- Designing a grid-based UI that feels balanced on desktop and mobile.  
+- Creating visual cohesion through bold fonts and consistent color.  
+- Even simple interactions can feel exciting with the right design rhythm.
+

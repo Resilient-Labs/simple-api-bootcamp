@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    background-color: #111;
+    color: #fff;
+    font-family: 'Rubik', sans-serif;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Bungee', cursive;
+    font-size: 36px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    color: #ffd166;
+}
+
+/* --- category grid --- */
+#categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    justify-content: center;
+    margin: 0 auto 30px auto;
+    max-width: 800px;
+}
+
+#categories button {
+    aspect-ratio: 1 / 1;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Bungee', cursive;
+    color: #111;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#categories button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+#categories button.selected {
+    outline: 3px solid #fff;
+    outline-offset: -3px;
+}
+
+/* tile colors */
+#categories button:nth-child(1) {
+    background-color: #ff5757;
+}
+
+
+#categories button:nth-child(2) {
+    background-color: #ff9f1c;
+}
+
+
+#categories button:nth-child(3) {
+    background-color: #ffd166;
+}
+
+
+#categories button:nth-child(4) {
+    background-color: #06d6a0;
+}
+
+
+#categories button:nth-child(5) {
+    background-color: #118ab2;
+}
+
+
+#categories button:nth-child(6) {
+    background-color: #6c63ff;
+}
+
+
+#categories button:nth-child(7) {
+    background-color: #ef476f;
+}
+
+#categories button:nth-child(8) {
+    background-color: #7bd389;
+}
+
+
+/* --- main buttons --- */
+#startGame {
+    background-color: #ffd166;
+    border: none;
+    border-radius: 999px;
+    color: #111;
+    font-family: 'Bungee', cursive;
+    font-size: 20px;
+    padding: 14px 40px;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: background-color 0.15s ease;
+}
+
+#startGame:hover {
+    background-color: #ffb347;
+}
+
+/* --- question area --- */
+#question {
+    margin: 20px auto;
+    font-size: 22px;
+    max-width: 600px;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* --- true or false options --- */
+#choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#choices label {
+    background-color: #222;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 999px;
+    font-family: 'Bungee', cursive;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+#choices label:hover {
+    background-color: #333;
+}
+
+#choices input[type="radio"] {
+    display: none;
+}
+
+#choices input[type="radio"]:checked+span {
+    background-color: #06d6a0;
+    color: #111;
+}
+
+#feedback {
+    min-height: 20px;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+#submitAnswer,
+#next {
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 20px;
+    font-family: 'Bungee', cursive;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: background-color 0.15s ease;
+}
+
+#submitAnswer:hover,
+#next:hover {
+    background-color: #666;
+}
+
+#submitAnswer:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.hidden {
+    display: none;
+}
+
+
+@media (max-width: 700px) {
+    #categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    #categories button {
+        font-size: 16px;
+    }
+}
