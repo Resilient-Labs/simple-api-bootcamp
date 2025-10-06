@@ -1,0 +1,72 @@
+body{
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      background-image: url("zipcode.webp");
+}
+section{
+    padding: 10%;
+}
+h1{
+    font-size: 3.5em;
+    color: white;
+    font-weight: bold;
+}
+h2{
+    color: white;
+}
+input{
+    width: 20%;
+    height: 25px;
+    font-size: 1em;
+}
+input:hover{
+    cursor: pointer;
+}
+
+button{
+    width: 15%;
+    height: 30px;
+    background-color: greenyellow;
+    font-size: 1em;
+}
+button:hover{
+    cursor: pointer;
+}
+@media screen and (max-width: 940px){
+    input{
+        width: 40%;
+    }
+    button{
+        width: 20%;
+    }
+}
+@media screen and (max-width: 612px){
+    h1{
+     font-size: 3em;
+     font-weight: bold;
+    }
+    #both{
+        display: flex;
+        flex-direction: column;
+    }
+    input{
+        width: 60%;
+        margin-bottom: 20px;
+    }
+    button{
+        width: 60%;
+    }
+}
+@media screen and (max-width: 228px){
+    h1{
+        font-size: 2.5em;
+    }
+    h2{
+        font-size: 1.5em;
+    }
+    input{
+        font-size: 0.8em;
+    }
+    button{
+        font-size: 0.8em;
+    }
+}
