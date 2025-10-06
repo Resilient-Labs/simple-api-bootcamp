@@ -1,22 +1,28 @@
-# 📊 Project: Simple API 1
+# Stock Market Website 🚀
 
-### Goal: Display data returned from an api
+![alt text](image.png)
 
-### How to submit your code for review:
+# Description
+This website enables user to enter a stock name or symbol and return its financial data
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+## How It's Made:
+Tech used: 
+- HTML
+- CSS
+- JavaScript
+- API
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## Lessons Learned:
+- How to integrate API database into JS
+
+## Notes
+- Would like to commit better styling to website
+
+## Future updates
+- Adding a stock description, allow searches through stock name, and adding ticker graph widget
+
+#### API Used
+- Stock data API - https://aletheiaapi.com/
+- Stock logo API - https://docs.logokit.com/api-reference/stock-logo-API 
+
+
