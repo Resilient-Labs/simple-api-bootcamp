@@ -1,22 +1,14 @@
-# 📊 Project: Simple API 1
+Project: Simple API 1
 
-### Goal: Display data returned from an api
+The Simple API1 project focuses on U.S. zip codes. It uses an API that contains all U.S. zip code data. The user enters a zip code in the input field and receives information about the corresponding area.
 
-### How to submit your code for review:
+How It's Made:
+Tech used: HTML, CSS, and JavaScript
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Lessons Learned:
+From this project, I gained experience in making HTTP requests to an external API using fetch.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+<img width="1185" height="604" alt="Screenshot 2025-10-09 at 3 23 49 PM" src="https://github.com/user-attachments/assets/5edd3c61-7377-4f33-ad63-b49acd5a1fe0" />
+
+Find the live project here https://innocent-r.github.io/simple-api/
