@@ -1,22 +1,19 @@
-# 📊 Project: Simple API 1
+#  Project:"Abyssinian" information
+<img width="1920"  alt="image" src="https://github.com/user-attachments/assets/f730652e-f2cf-468f-86bf-37fed7ec7ae6" />
 
-### Goal: Display data returned from an api
+This project manages the client-side interaction for a simple application that interfaces with The Cat API. An event listener on a button triggers the getPic function, which uses the fetch() API to make a GET request to a specific, hardcoded API endpoint URL. The script then parses the returned JSON data and dynamically updates the webpage by setting the src attribute of an image element to the cat's picture URL, and populating paragraph and heading elements with the cat's description, origin, and height data, demonstrating basic API consumption and DOM manipulation.
 
-### How to submit your code for review:
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+
+### Tech Stack
+- HTML
+
+- CSS
+  
+- JavaScript
+
+### Live Demo
+Click the link on the right under About to see the live demo.
+
