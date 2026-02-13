@@ -15,8 +15,24 @@
   - Anything specific on which you want feedback!
 
 Example:
-```
+
 I completed the challenge: 5
 I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+
+https://justinjoshi.github.io/simple-api-bootcamp/
+
+cat
+
+press button, get cat.
+
+
+Tech used: HTML, CSS, JavaScript
+
+I used a simple fetch request to get cat
+
+Optimizations
+
+shoulda put more cat tbh
+
+Lessons Learned:
+i learned that i love putting cats into the dom. its very fun to watch them be silly
